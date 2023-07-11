@@ -1,3 +1,3 @@
-# Welcome to the git_practise wiki!
+# Welcome to the git_practice wiki!
 
-**This Wiki Writting for practise propose
+**This Wiki Writing for practice propose**
